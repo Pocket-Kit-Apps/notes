@@ -1,0 +1,16 @@
+{
+  "color": "YELLOW",
+  "isTrashed": false,
+  "isPinned": true,
+  "isArchived": false,
+  "title": "Weekend ideas",
+  "textContent": "Walk in the park.\nTry a new soup recipe.",
+  "textContentHtml": "<p>Walk in the park.</p>",
+  "userEditedTimestampUsec": 1795026600000000,
+  "createdTimestampUsec": 1793631840000000,
+  "labels": [
+    {
+      "name": "Ideas"
+    }
+  ]
+}

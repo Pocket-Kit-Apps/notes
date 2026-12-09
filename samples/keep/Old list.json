@@ -1,0 +1,10 @@
+{
+  "color": "BROWN",
+  "isTrashed": true,
+  "isPinned": false,
+  "isArchived": false,
+  "title": "Old list",
+  "textContent": "Example",
+  "userEditedTimestampUsec": 1790856000000000,
+  "createdTimestampUsec": 1780315200000000
+}

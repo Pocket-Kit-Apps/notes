@@ -1,0 +1,10 @@
+{
+  "color": "GRAY",
+  "isTrashed": true,
+  "isPinned": false,
+  "isArchived": false,
+  "title": "Draft list",
+  "textContent": "One\nTwo",
+  "userEditedTimestampUsec": 1794830400000000,
+  "createdTimestampUsec": 1793534400000000
+}

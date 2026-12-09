@@ -1,0 +1,36 @@
+{
+  "color": "TEAL",
+  "isTrashed": false,
+  "isPinned": true,
+  "isArchived": false,
+  "title": "Shopping",
+  "listContent": [
+    {
+      "text": "Oat milk",
+      "textHtml": "<p>Oat milk</p>",
+      "isChecked": false
+    },
+    {
+      "text": "Eggs",
+      "textHtml": "<p>Eggs</p>",
+      "isChecked": false
+    },
+    {
+      "text": "Bread",
+      "textHtml": "<p>Bread</p>",
+      "isChecked": true
+    },
+    {
+      "text": "Coffee",
+      "textHtml": "<p>Coffee</p>",
+      "isChecked": false
+    }
+  ],
+  "userEditedTimestampUsec": 1795180320000000,
+  "createdTimestampUsec": 1794301200000000,
+  "labels": [
+    {
+      "name": "Shopping"
+    }
+  ]
+}

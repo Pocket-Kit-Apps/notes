@@ -1,0 +1,21 @@
+{
+  "color": "ORANGE",
+  "isTrashed": false,
+  "isPinned": false,
+  "isArchived": false,
+  "title": "Photo note",
+  "textContent": "A picture was attached in the export folder.",
+  "attachments": [
+    {
+      "filePath": "photo.jpg",
+      "mimetype": "image/jpeg"
+    }
+  ],
+  "userEditedTimestampUsec": 1793866800000000,
+  "createdTimestampUsec": 1793866320000000,
+  "labels": [
+    {
+      "name": "Errands"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "color": "CERULEAN",
+  "isTrashed": false,
+  "isPinned": false,
+  "isArchived": true,
+  "title": "Library hold",
+  "textContent": "Pick up the reserved book on Tuesday.",
+  "userEditedTimestampUsec": 1789407900000000,
+  "createdTimestampUsec": 1788260400000000,
+  "labels": [
+    {
+      "name": "Reading"
+    }
+  ]
+}

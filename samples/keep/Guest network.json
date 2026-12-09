@@ -1,0 +1,9 @@
+{
+  "color": "RED",
+  "isTrashed": false,
+  "isPinned": false,
+  "isArchived": false,
+  "title": "Guest network",
+  "textContent": "example-network\nexample-password",
+  "userEditedTimestampUsec": 1550142205722000
+}

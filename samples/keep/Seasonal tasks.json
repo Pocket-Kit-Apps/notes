@@ -1,0 +1,24 @@
+{
+  "color": "PINK",
+  "isTrashed": false,
+  "isPinned": false,
+  "isArchived": true,
+  "title": "Seasonal tasks",
+  "listContent": [
+    {
+      "text": "Store the coats",
+      "isChecked": true
+    },
+    {
+      "text": "Buy gloves",
+      "isChecked": false
+    }
+  ],
+  "userEditedTimestampUsec": 1772460000000000,
+  "createdTimestampUsec": 1770818400000000,
+  "labels": [
+    {
+      "name": "Errands"
+    }
+  ]
+}

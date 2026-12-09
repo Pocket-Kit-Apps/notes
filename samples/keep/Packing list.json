@@ -1,0 +1,28 @@
+{
+  "color": "PURPLE",
+  "isTrashed": false,
+  "isPinned": false,
+  "isArchived": false,
+  "title": "Packing list",
+  "listContent": [
+    {
+      "text": "Charger",
+      "isChecked": true
+    },
+    {
+      "text": "Notebook",
+      "isChecked": false
+    },
+    {
+      "text": "Socks",
+      "isChecked": false
+    }
+  ],
+  "userEditedTimestampUsec": 1794513600000000,
+  "createdTimestampUsec": 1785600000000000,
+  "labels": [
+    {
+      "name": "Errands"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "color": "GREEN",
+  "isTrashed": false,
+  "isPinned": false,
+  "isArchived": false,
+  "title": "Soup",
+  "textContent": "Onion, carrots, and broth.",
+  "annotations": [
+    {
+      "source": "WEBLINK",
+      "title": "Simple soup",
+      "url": "https://example.com/soup",
+      "description": "A link preview stored with the note."
+    }
+  ],
+  "userEditedTimestampUsec": 1792523400000000,
+  "createdTimestampUsec": 1792522920000000,
+  "labels": [
+    {
+      "name": "Ideas"
+    }
+  ]
+}
